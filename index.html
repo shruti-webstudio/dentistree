@@ -8,12 +8,12 @@ header{position:sticky;top:0;z-index:20;background:#ffffffdd;backdrop-filter:blu
 .logo{font-size:30px;font-weight:900;color:#0d2b20;text-decoration:none}.logo span{color:#2fbf5a}nav a{text-decoration:none;color:#234;font-weight:bold;margin-left:20px}
 .call{background:#087f5b;color:#fff!important;padding:12px 20px;border-radius:30px}
 .hero{min-height:calc(100vh - 75px);display:flex;align-items:center;padding:70px 5%;background:linear-gradient(90deg,#06281ccc,#06281c99 48%,#06281c22),url('hero.jpeg') center 25%/cover no-repeat;color:#fff}
-.hero-in{max-width:1180px;width:100%;margin:auto}.hero-text{max-width:620px}
-.badge{display:inline-block;background:#fff;color:#087f5b;padding:9px 16px;border-radius:30px;font-weight:bold}
-h1{font-size:64px;line-height:1.02;margin:20px 0}h1 span{color:#7bf1a8}
-.hero p{font-size:18px;line-height:1.7;color:#eafff1}.btn{display:inline-block;padding:16px 27px;border-radius:40px;text-decoration:none;font-weight:bold;margin:12px 8px 0 0}
-.wa{background:linear-gradient(135deg,#25D366,#128C7E);color:#fff}.outline{background:#fff;color:#087f5b;border:2px solid #087f5b}
-.rating{display:inline-block;margin-top:22px;background:#fff;color:#0d2b20;padding:14px 20px;border-radius:20px;font-weight:bold}
+.hero-in{max-width:1180px;width:100%;margin:auto}.hero-text{max-width:600px}
+.badge{display:inline-block;background:#fff;color:#087f5b;padding:9px 16px;border-radius:30px;font-weight:bold;letter-spacing:1px;font-size:13px}
+h1{font-size:66px;line-height:1.02;margin:22px 0 16px}h1 span{color:#7bf1a8}
+.hero p{font-size:19px;line-height:1.6;color:#eafff1;margin:0 0 10px}
+.btn{display:inline-block;padding:16px 28px;border-radius:40px;text-decoration:none;font-weight:bold;margin:18px 8px 0 0}
+.wa{background:linear-gradient(135deg,#25D366,#128C7E);color:#fff}.outline{background:#fff;color:#087f5b}
 .stars{color:#f5a623;font-size:22px}.marquee{background:#102a22;color:#fff;padding:16px;white-space:nowrap;overflow:hidden;font-weight:bold}
 .marquee span{display:inline-block;animation:move 18s linear infinite}@keyframes move{to{transform:translateX(-50%)}}
 section{max-width:1180px;margin:auto;padding:70px 20px}h2{font-size:42px;text-align:center;margin:8px 0}.sub{text-align:center;color:#678;margin-bottom:38px}
@@ -26,27 +26,39 @@ section{max-width:1180px;margin:auto;padding:70px 20px}h2{font-size:42px;text-al
 .center{text-align:center;margin-top:35px}.see-all{display:inline-block;background:#087f5b;color:#fff;padding:16px 32px;border-radius:40px;text-decoration:none;font-weight:bold;box-shadow:0 15px 30px #087f5b44}
 .gallery-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.gallery-grid img{width:100%;height:320px;object-fit:cover;display:block;border-radius:26px;box-shadow:0 15px 35px #0002}
 .why{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}.why div{background:#eafff1;padding:26px;border-radius:24px;text-align:center;font-weight:bold}
-.doctor{background:linear-gradient(135deg,#065f46,#22a852);color:#fff;border-radius:38px;padding:55px 30px;text-align:center}
-.doctor p{line-height:1.75;max-width:700px;margin:auto}.review{line-height:1.7}
-.avatar{width:52px;height:52px;border-radius:50%;background:#dcfce7;display:grid;place-items:center;font-weight:900;color:#087f5b;font-size:21px}
+.doctor{display:grid;grid-template-columns:.85fr 1.15fr;overflow:hidden;background:#fff;border-radius:38px;box-shadow:0 25px 55px #087f5b33}
+.doctor-card{background:linear-gradient(160deg,#065f46,#22a852);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:55px 25px;text-align:center}
+.doctor-initial{width:150px;height:150px;border:3px solid #ffffff88;border-radius:50%;display:grid;place-items:center;font-size:58px;font-weight:900;background:#ffffff22}
+.doctor-card h3{font-size:30px;margin:24px 0 6px}.doctor-card p{margin:0;color:#dcfce7;font-weight:bold;letter-spacing:1px}
+.doctor-info{padding:55px}.doctor-info .small{color:#087f5b;font-weight:bold;letter-spacing:2px;font-size:13px}
+.doctor-info h2{text-align:left;font-size:44px;margin:12px 0}.doctor-info p{color:#567;line-height:1.75;font-size:17px}
+.doctor-points{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin:28px 0}
+.doctor-points div{background:#eafff1;color:#065f46;padding:18px 10px;border-radius:20px;text-align:center;font-weight:bold;line-height:1.5}
+.review{line-height:1.7}.avatar{width:52px;height:52px;border-radius:50%;background:#dcfce7;display:grid;place-items:center;font-weight:900;color:#087f5b;font-size:21px}
 details{background:#fff;padding:21px 25px;border-radius:20px;margin:13px 0;box-shadow:0 9px 28px #0001}summary{font-weight:bold;cursor:pointer}
-.visit{text-align:center;background:linear-gradient(135deg,#eafff1,#fff);border:2px solid #bbf7d0;border-radius:38px;padding:50px 25px}
+.visit{display:grid;grid-template-columns:1fr 1fr;overflow:hidden;background:#fff;border-radius:38px;box-shadow:0 25px 55px #0002}
+.visit img{width:100%;height:100%;min-height:480px;object-fit:cover;display:block}
+.visit-info{padding:55px}.visit-info .small{color:#087f5b;font-weight:bold;letter-spacing:2px;font-size:13px}
+.visit-info h2{text-align:left;font-size:44px;margin:12px 0 25px}
+.visit-line{display:flex;gap:16px;margin:22px 0;line-height:1.65;color:#456}
+.visit-line span{flex:0 0 48px;width:48px;height:48px;display:grid;place-items:center;background:#eafff1;border-radius:16px;font-size:23px}
+.visit-line b{color:#0d2b20}.visit-buttons{margin-top:30px}
+.visit-buttons a{display:inline-block;padding:15px 24px;border-radius:40px;text-decoration:none;font-weight:bold;margin:0 8px 12px 0}
+.directions{background:#087f5b;color:#fff}.call-btn{background:#eafff1;color:#087f5b}.whatsapp-btn{background:#25D366;color:#fff}
 footer{background:#0b2119;color:#fff;padding:55px 5% 30px}.footer-grid{max-width:1180px;margin:auto;display:grid;grid-template-columns:1.3fr 1fr 1.2fr;gap:40px}
 footer h3{margin-top:0;color:#7bf1a8}footer p{line-height:1.8;color:#d7e8dd}footer a{display:block;color:#fff;text-decoration:none;margin:10px 0}
 .footer-logo{font-size:32px;font-weight:900}.footer-logo span{color:#35c759}.copyright{max-width:1180px;margin:35px auto 0;padding-top:20px;border-top:1px solid #ffffff33;text-align:center;color:#bcd}
 .float{position:fixed;right:18px;bottom:18px;z-index:30;background:#25D366;color:#fff;padding:16px 22px;border-radius:40px;text-decoration:none;font-weight:bold;box-shadow:0 15px 35px #0004}
-@media(max-width:780px){nav a:not(.call){display:none}.hero{min-height:78vh;padding:50px 6%;background:linear-gradient(180deg,#06281c22,#06281cd9 72%),url('hero.jpeg') center 20%/cover no-repeat;align-items:flex-end}h1{font-size:44px}.gallery-grid{grid-template-columns:1fr}.gallery-grid img{height:300px}.footer-grid{grid-template-columns:1fr;gap:28px}}
+@media(max-width:780px){nav a:not(.call){display:none}.hero{min-height:78vh;padding:50px 6%;background:linear-gradient(180deg,#06281c22,#06281cd9 70%),url('hero.jpeg') center 20%/cover no-repeat;align-items:flex-end}h1{font-size:44px}.gallery-grid{grid-template-columns:1fr}.gallery-grid img{height:300px}.doctor,.visit{grid-template-columns:1fr}.doctor-info,.visit-info{padding:38px 28px}.doctor-points{grid-template-columns:1fr}.visit img{min-height:300px;height:300px}.footer-grid{grid-template-columns:1fr;gap:28px}}
 </style></head><body>
 <header><a class="logo" href="index.html">Dentis<span>tree</span></a><nav><a href="index.html">Home</a><a href="treatments.html">Treatments</a><a href="gallery.html">Gallery</a><a href="#doctor">Doctor</a><a href="#reviews">Reviews</a><a class="call" href="tel:+919552026262">Call Clinic</a></nav></header>
 
 <div class="hero"><div class="hero-in"><div class="hero-text">
-<span class="badge">🌿 DENTAL CLINIC • KOTHRUD, PUNE</span>
+<span class="badge">DENTAL CLINIC • KOTHRUD, PUNE</span>
 <h1>Your smile deserves <span>expert care.</span></h1>
-<p>Advanced, gentle dentistry by <b>Dr. Pooja Kulkarni, MDS (OMFP)</b>, near Ashish Garden, DP Road.</p>
+<p>By <b>Dr. Pooja Kulkarni, MDS (OMFP)</b></p>
 <a class="btn wa" href="https://wa.me/919552026262?text=Hello%20Dentistree%2C%20I%20want%20to%20book%20an%20appointment">Book Appointment</a>
-<a class="btn outline" href="treatments.html">View Treatments ↓</a>
-<p><b>Mon-Sat:</b> 10 AM-1 PM, 4:30-8 PM<br><b>Sunday:</b> Closed</p>
-<div class="rating"><span class="stars">★★★★★</span><br>Trusted by patients in Kothrud</div>
+<a class="btn outline" href="treatments.html">View Treatments</a>
 </div></div></div>
 
 <div class="marquee"><span>🦷 Dental Implants &nbsp; ✨ Root Canal &nbsp; 😁 Aligners &nbsp; 👑 Zirconia Crowns &nbsp; ⚡ Laser Dentistry &nbsp; 👶 Kids Dentistry &nbsp; 🦷 Dental Implants &nbsp; ✨ Root Canal &nbsp; 😁 Aligners &nbsp; 👑 Zirconia Crowns &nbsp; ⚡ Laser Dentistry &nbsp; 👶 Kids Dentistry &nbsp;</span></div>
@@ -68,10 +80,13 @@ footer h3{margin-top:0;color:#7bf1a8}footer p{line-height:1.8;color:#d7e8dd}foot
 <section><h2>Why Patients Choose Dentistree</h2><p class="sub">Care that feels personal, treatment that feels comfortable</p>
 <div class="why"><div>🎓<br><br>MDS Specialist Doctor</div><div>🧼<br><br>Clean & Hygienic Clinic</div><div>💬<br><br>Clear Step-by-Step Explanation</div><div>📍<br><br>Easy DP Road Location</div></div></section>
 
-<section id="doctor"><div class="doctor"><div style="font-size:55px">🌿</div><h2>Meet Your Doctor</h2>
-<h3 style="font-size:32px">Dr. Pooja Kulkarni</h3><p><b>MDS (OMFP)</b></p>
-<p>Every treatment is explained clearly before it begins, so you always know what to expect and can smile with confidence.</p>
-<a class="btn wa" href="https://wa.me/919552026262">Chat With Clinic</a></div></section>
+<section id="doctor"><div class="doctor">
+<div class="doctor-card"><div class="doctor-initial">Dr. P</div><h3>Dr. Pooja Kulkarni</h3><p>MDS (OMFP)</p></div>
+<div class="doctor-info"><span class="small">MEET YOUR DOCTOR</span><h2>Expert care, explained clearly.</h2>
+<p>Every treatment is explained step by step before it begins, so you always know what to expect and can smile with confidence.</p>
+<div class="doctor-points"><div>🎓<br>Specialist Care</div><div>💬<br>Clear Explanation</div><div>🌿<br>Gentle Treatment</div></div>
+<a class="see-all" href="https://wa.me/919552026262?text=Hello%20Dentistree%2C%20I%20want%20to%20book%20a%20consultation">Book a Consultation →</a></div>
+</div></section>
 
 <section id="reviews"><h2>Patient Reviews</h2><p class="sub">What patients say about Dentistree</p><div class="grid">
 <div class="card review"><div class="avatar">J</div><p class="stars">★★★★★</p><p>“Extremely well equipped, hygienic and clean clinic. Dr. Kulkarni explains everything clearly.”</p><b>Jay Wadnerkar</b></div>
@@ -83,11 +98,17 @@ footer h3{margin-top:0;color:#7bf1a8}footer p{line-height:1.8;color:#d7e8dd}foot
 <details><summary>Where is Dentistree located?</summary><p>DP Road, near Ashish Garden, Kothrud, Pune.</p></details>
 <details><summary>What are the clinic timings?</summary><p>Monday to Saturday, 10 AM-1 PM and 4:30-8 PM. Sunday closed.</p></details></section>
 
-<section><div class="visit"><div style="font-size:48px">📍</div><h2>Visit Dentistree</h2>
-<p>Shop No. 11, Mangal Karyala, Shivrudra Apartment, DP Road,<br>Near Agra Food Shopee, Ashish Garden, Kothrud, Pune 411038</p>
-<p><b>+91 95520 26262</b></p>
-<a class="btn wa" href="https://www.google.com/maps/search/?api=1&query=Dentistree+DP+Road+Ashish+Garden+Kothrud+Pune">Get Directions</a>
-<a class="btn outline" href="tel:+919552026262">Call Now</a></div></section>
+<section><div class="visit">
+<img src="clinic.jpg" alt="Dentistree Dental Clinic, Kothrud">
+<div class="visit-info"><span class="small">VISIT US</span><h2>Visit Dentistree</h2>
+<div class="visit-line"><span>📍</span><div><b>Clinic Address</b><br>Shop No. 11, Mangal Karyala, Shivrudra Apartment, DP Road, Near Agra Food Shopee, Ashish Garden, Kothrud, Pune 411038</div></div>
+<div class="visit-line"><span>🕙</span><div><b>Clinic Timings</b><br>Monday to Saturday<br>10 AM-1 PM &nbsp;•&nbsp; 4:30-8 PM<br>Sunday Closed</div></div>
+<div class="visit-line"><span>📞</span><div><b>Call the Clinic</b><br>+91 95520 26262</div></div>
+<div class="visit-buttons">
+<a class="directions" href="https://www.google.com/maps/search/?api=1&query=Dentistree+DP+Road+Ashish+Garden+Kothrud+Pune">Get Directions</a>
+<a class="call-btn" href="tel:+919552026262">Call Now</a>
+<a class="whatsapp-btn" href="https://wa.me/919552026262">WhatsApp</a>
+</div></div></div></section>
 
 <footer><div class="footer-grid">
 <div><div class="footer-logo">Dentis<span>tree</span> 🌿</div><p>Advanced and gentle dental care by Dr. Pooja Kulkarni, MDS (OMFP), in Kothrud, Pune.</p><p><b>Mon-Sat:</b> 10 AM-1 PM, 4:30-8 PM<br><b>Sunday:</b> Closed</p></div>
